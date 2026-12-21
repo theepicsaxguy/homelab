@@ -25,7 +25,7 @@ talos_image = {
 }
 
 kubernetes_image = {
-  update_version = "1.37.1" # renovate: github-releases=kubernetes/kubernetes versioning=loose
+  update_version = "1.38.0" # renovate: github-releases=kubernetes/kubernetes versioning=loose
 }
 
 oidc = {

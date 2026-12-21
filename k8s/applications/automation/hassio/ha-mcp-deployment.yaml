@@ -27,7 +27,7 @@ spec:
           type: RuntimeDefault
       initContainers:
         - name: install-deps
-          image: ghcr.io/homeassistant-ai/ha-mcp:latest@sha256:600677bbd7574dfb59682e40d6945f73fcc8852d3684b3671506602473942448
+          image: ghcr.io/homeassistant-ai/ha-mcp:latest@sha256:ac52bdc92f4b4c88f5aff85f5e1660860823d3486147f82b6726ea9b9d06cbe6
           imagePullPolicy: IfNotPresent
           command:
             - sh
@@ -50,7 +50,7 @@ spec:
               mountPath: /tmp
       containers:
         - name: ha-mcp
-          image: ghcr.io/homeassistant-ai/ha-mcp:latest@sha256:600677bbd7574dfb59682e40d6945f73fcc8852d3684b3671506602473942448
+          image: ghcr.io/homeassistant-ai/ha-mcp:latest@sha256:ac52bdc92f4b4c88f5aff85f5e1660860823d3486147f82b6726ea9b9d06cbe6
           imagePullPolicy: IfNotPresent
           command:
             - /venv/bin/python
