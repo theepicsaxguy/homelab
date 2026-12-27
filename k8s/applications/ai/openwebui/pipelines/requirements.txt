@@ -35,4 +35,4 @@ llama-index-readers-file==0.7.0
 llama-index-readers-llama-parse==0.7.0
 opencv-python==5.0.0.93
 opik==2.2.127
-transformers==5.21.0
+transformers==5.25.0
