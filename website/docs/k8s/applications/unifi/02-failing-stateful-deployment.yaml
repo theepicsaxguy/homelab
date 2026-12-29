@@ -104,7 +104,7 @@ spec:
 
       containers:
       - name: unifi-controller
-        image: lscr.io/linuxserver/unifi-network-application:10.6.109
+        image: lscr.io/linuxserver/unifi-network-application:10.6.111
         imagePullPolicy: Always
 
         # This container will run as UID=1000 after init fixes perms
