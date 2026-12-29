@@ -36,7 +36,7 @@ jobs:
 
       - name: Run Vale with reviewdog
         if: steps.changed.outputs.any_changed == 'true'
-        uses: errata-ai/vale-action@v3.0.0
+        uses: errata-ai/vale-action@v3.0.1
         with:
           files: ${{ steps.changed.outputs.all_changed_files }}
           separator: ','
